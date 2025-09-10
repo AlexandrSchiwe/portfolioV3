@@ -136,3 +136,34 @@ main section div:nth-child(2) {
         font-size: 18px;
     }
 } */
+
+/* =============================
+          Mobile
+============================= */
+
+.logo-mobile {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  #main img:first-child {
+    display: none;
+  }
+
+  body {
+    background-color: #000; /* schwarzer Hintergrund */
+  }
+
+  .logo-mobile {
+    display: block;
+    max-width: 80%;
+    height: auto;
+  }
+
+  #main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 60px); /* abzüglich Header */
+  }
+}
